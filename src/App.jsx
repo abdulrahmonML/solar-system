@@ -11,13 +11,13 @@ import Footer from "./components/Footer";
 function App() {
   return (
     <>
-      <Hero />
       <Navbar />
+      <Hero />
       <VideoSection />
       <PlanetsGrid />
-      <PlanetCard />
       <DataTable />
       <ContactForm />
+      <Footer />
     </>
   );
 }
